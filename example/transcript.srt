@@ -1,0 +1,23 @@
+1
+00:00:00,500 --> 00:00:04,000
+Ana: Welcome to the Example Show. I'm Ana.
+
+2
+00:00:04,200 --> 00:00:07,500
+Ben: And I'm Ben. This episode is thirty seconds of a quiet tone.
+
+3
+00:00:07,800 --> 00:00:12,000
+Ben: It's here so that you can test your site before you publish anything real.
+
+4
+00:00:12,400 --> 00:00:18,000
+Ana: One thing to remember: the words in a transcript are never changed, even <these> & those.
+
+5
+00:00:18,300 --> 00:00:24,000
+Ana: Tap a time on the page, and the player jumps to it.
+
+6
+00:00:24,200 --> 00:00:29,000
+Ben: Thanks for listening.

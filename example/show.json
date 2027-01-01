@@ -1,0 +1,16 @@
+{
+  "title": "The Example Show",
+  "description": "A podcast that exists only to test a podcast site.",
+  "author": "Ana Example",
+  "ownerEmail": "podcast@example.com",
+  "language": "en",
+  "timeZone": "America/Los_Angeles",
+  "category": ["Education", "How To"],
+  "explicit": false,
+  "type": "episodic",
+  "copyright": "Ana Example",
+  "artwork": "artwork.jpg",
+  "baseUrl": "https://podcast.example.com",
+  "podcastGuid": "",
+  "links": { "apple": "", "spotify": "", "youtube": "" }
+}

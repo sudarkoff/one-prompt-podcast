@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "npm --prefix template install --no-audit --no-fund && node --test \"test/*.test.mjs\""
+  }
+}

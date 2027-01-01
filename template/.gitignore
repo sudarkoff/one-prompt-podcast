@@ -1,0 +1,7 @@
+node_modules/
+dist/
+preview/
+media/
+.wrangler/
+.dev.vars
+.DS_Store

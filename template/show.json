@@ -1,0 +1,16 @@
+{
+  "title": "",
+  "description": "",
+  "author": "",
+  "ownerEmail": "",
+  "language": "en",
+  "timeZone": "",
+  "category": ["", ""],
+  "explicit": false,
+  "type": "episodic",
+  "copyright": "",
+  "artwork": "artwork.jpg",
+  "baseUrl": "",
+  "podcastGuid": "",
+  "links": { "apple": "", "spotify": "", "youtube": "" }
+}
