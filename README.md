@@ -2,7 +2,7 @@
 
 Paste one prompt into your AI agent, and it sets up a podcast website on your own Cloudflare account. After that, you hand it finished files, and it publishes the episode.
 
-> **Status:** a first version. It's tested on a computer, and it hasn't run a real show yet.
+> **Status:** a first version.
 
 ## Why
 
